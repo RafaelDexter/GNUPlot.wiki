@@ -16,9 +16,7 @@ Nada... :swimmer:
 
 ### Make
 
-```
-Makefile:911: recipe for target 'term.o' failed
-```
+ :black_square_button: **Makefile:911: recipe for target 'term.o' failed**
 
 Provavelmente o **GNUPlot** não encontrou o diretório:
 
