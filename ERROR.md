@@ -15,9 +15,6 @@ Nada... :swimmer:
 ## Configuração final
 
 ### Make
-
- :black_square_button: **Makefile:911: recipe for target 'term.o' failed**
-
 Provavelmente o **GNUPlot** não encontrou o diretório:
 
 ```
@@ -26,3 +23,11 @@ Provavelmente o **GNUPlot** não encontrou o diretório:
 
 Verifique o diretório! Pode ser também que não tenha o pacote `gnuplot-tex`  :package:
 tente instalá-lo.
+
+ :black_square_button: **Makefile:911: recipe for target 'term.o' failed**
+
+Adicione no `./configure` mais isso `LUA_CFLAGS=-I/usr/include/lua5.2`
+
+ :black_square_button: **Makefile:983: recipe for target 'qtterminal/qt_term.o' failed**
+
+????Adicione no `./configure` mais isso `QT_CFLAGS=-I/usr/include/qt4/QtCore`
