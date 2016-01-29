@@ -57,7 +57,7 @@ Agora (ou antes, tanto faz  :stuck_out_tongue:) você deve fazer o *download* do
 
 Versão [5.0.2](http://sourceforge.net/projects/gnuplot/files/)
 
-### Instalação
+### Instalando
 
 Abra um terminal e vá até onde o *download* foi salvo. Para descompactar você pode utilizar o seguinte comando:
 
@@ -97,10 +97,23 @@ root@dexter:~/gnuplot-5.0.2# make install
 
 ### Recomendada
 
+
 ```sh
 ~/Downloads$ cd gnuplot-5.0.2
-~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/ \
---with-wx-single-threaded --with-cairo
+~/gnuplot-5.0.2$ ./configure --with-lua=yes \
+--with-texdir=/usr/share/texmf/tex/latex/ --with-cairo
+.
+.
+.
+~/gnuplot-5.0.2s$ make
+```
+#### Só para *experts*  :trollface:
+
+```sh
+~/Downloads$ cd gnuplot-5.0.2
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+--with-cairo CC=gcc CFLAGS=-O3 CPPFLAGS= CPP=cpp CXX=g++ CXXFLAGS=-O3 \
+OBJC=gcc OBJCFLAGS=-O3 CFLAGS=-O3 QT_CFLAGS=-O3
 .
 .
 .
