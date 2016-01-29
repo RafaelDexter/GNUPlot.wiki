@@ -128,7 +128,7 @@ gnuplot>
 
 Para um teste rápido, digite `test` e um gráfico deve aparecer
 
-[!test-graph](https://github.com/RafaelDexter/GNUPlot/blob/master/img/test.png)
+![test-graph](https://github.com/RafaelDexter/GNUPlot/blob/master/img/test.png)
 
 ## TiKZ
 
