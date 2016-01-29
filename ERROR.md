@@ -1,7 +1,7 @@
 Tentarei aqui ajudar com alguns erros na instalação do [GNUPlot](https://github.com/RafaelDexter/GNUPlot/wiki/GNUPlot).
 
 # Índice
-+ [Dependências]()
++ [Dependências](https://github.com/RafaelDexter/GNUPlot/wiki/ERROR#depend%C3%AAncias)
 + [Configurações preliminares]()
 + [Configuração final]()
   + [Make]()
