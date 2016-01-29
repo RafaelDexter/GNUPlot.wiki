@@ -2,9 +2,9 @@ Tentarei aqui ajudar com alguns erros na instalação do [GNUPlot](https://githu
 
 # Índice
 + [Dependências](https://github.com/RafaelDexter/GNUPlot/wiki/ERROR#depend%C3%AAncias)
-+ [Configurações preliminares]()
-+ [Configuração final]()
-  + [Make]()
++ [Configurações preliminares](https://github.com/RafaelDexter/GNUPlot/wiki/ERROR#configura%C3%A7%C3%B5es-preliminares)
++ [Configuração final](https://github.com/RafaelDexter/GNUPlot/wiki/ERROR#configura%C3%A7%C3%A3o-final)
+  + [Make](https://github.com/RafaelDexter/GNUPlot/wiki/ERROR#make)
 
 ## Dependências
 Nada... :swimmer:
