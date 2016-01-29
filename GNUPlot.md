@@ -36,8 +36,8 @@ Os pacotes necessários são:
 você pode copiar e colar no seu terminal a seguinte linha:
 
 ```sh
-apt-get -f install automake checkinstall libx11-dev libxt-dev libgd2-xpm-dev  liblua5.2-dev \
-libcairo2-dev libpango1.0-dev libreadline6-dev libwxgtk3.0-dev
+root@dexter:~/Downloads# apt-get -f install automake checkinstall libx11-dev libxt-dev libgd2-xpm-dev \
+liblua5.2-dev libcairo2-dev libpango1.0-dev libreadline6-dev libwxgtk3.0-dev
 ```
 Mas atenção, pode acontecer que você já tenha algum desses pacotes e seu Linux ignore a instalação de outros pacaotes. Caso isso aconteça, instale separadamente pacote por pacote. :sweat_smile:
 
@@ -46,8 +46,8 @@ Mas atenção, pode acontecer que você já tenha algum desses pacotes e seu Lin
 Após ter instalado **todas** as depêndencias necessárias, é preciso criar dois *links* simbólicos. Acredito (:thought_balloon:) que para a maioria dos sistemas Linux o diretório não muda, estão basta copiar as seguintes linhas:
 
 ```sh
-ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pcc/usr/lib/pkgconfig/lua.pc
-ln -s /usr/lib/x86_64-linux-gnu/liblua5.2.so /usr/lib/liblua.so
+root@dexter:~/Downloads# ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pcc /usr/lib/pkgconfig/lua.pc
+root@dexter:~/Downloads# ln -s /usr/lib/x86_64-linux-gnu/liblua5.2.so /usr/lib/liblua.so
 ```
 ## Configuração final
 
@@ -68,18 +68,65 @@ Abra um terminal e vá até onde o *download* foi salvo. Para descompactar você
 ### Simples
 
 ```sh
-~/Downloads$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot
-make
-make install
+~/Downloads$ cd gnuplot-5.0.2
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot
+.
+.
+.
+~/gnuplot-5.0.2$ make
 ```
  :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
+
+Se ocorrer tudo certo, aparecerá a seguinte mensagem:
+
+```
+  LaTeX tutorial: no
+  cfg file for epslatex terminal: yes
+  TeX *.sty for lua/tikz terminal: yes
+  TeX files will be installed in /usr/share/texmf/tex/latex/gnuplot
+                               (use --with-texdir=DIR to change)
+  Help file: yes (always), in ${datarootdir}/gnuplot/5.0/gnuplot.gih
+  PostScript prologue files: yes (always)
+```
+
+Por fim:
+
+```sh
+root@dexter:~/gnuplot-5.0.2# make install
+```
 
 ### Recomendada
 
 ```sh
-~/Downloads$ ./configure --with-readline=gnu --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+~/Downloads$ cd gnuplot-5.0.2
+~/gnuplot-5.0.2$ ./configure --with-readline=gnu --with-lua=yes \
+--with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo
-make
-make install
+.
+.
+.
+~/gnuplot-5.0.2s$ make
+```
+ :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
+
+Se ocorrer tudo certo, aparecerá a seguinte mensagem:
+
+```
+  LaTeX tutorial: no
+  cfg file for epslatex terminal: yes
+  TeX *.sty for lua/tikz terminal: yes
+  TeX files will be installed in /usr/share/texmf/tex/latex/gnuplot
+                               (use --with-texdir=DIR to change)
+  Help file: yes (always), in ${datarootdir}/gnuplot/5.0/gnuplot.gih
+  PostScript prologue files: yes (always)
 ```
 
+Por fim:
+
+```sh
+root@dexter:~/gnuplot-5.0.2# make install
+```
+
+# Teste
+
+## Simples
