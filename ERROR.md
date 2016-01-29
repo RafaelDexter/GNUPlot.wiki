@@ -31,3 +31,10 @@ Adicione no `./configure` mais isso `LUA_CFLAGS=-I/usr/include/lua5.2`
  :black_square_button: **Makefile:983: recipe for target 'qtterminal/qt_term.o' failed**
 
 ????Adicione no `./configure` mais isso `QT_CFLAGS=-I/usr/include/qt4/QtCore`
+
+```
+/usr/bin/ld: wxterminal/wxt_gui.o: undefined reference to symbol 'XInitThreads'
+//usr/lib/x86_64-linux-gnu/libX11.so.6: error adding symbols: DSO missing from command line
+collect2: error: ld returned 1 exit status
+Makefile:787: recipe for target 'gnuplot' failed
+```
