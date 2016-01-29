@@ -99,8 +99,7 @@ root@dexter:~/gnuplot-5.0.2# make install
 
 ```sh
 ~/Downloads$ cd gnuplot-5.0.2
-~/gnuplot-5.0.2$ ./configure --with-readline=gnu --with-lua=yes \
---with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/ \
 --with-wx-single-threaded --with-cairo
 .
 .
