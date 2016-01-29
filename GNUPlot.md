@@ -1,11 +1,14 @@
 # GNUPlot
 
+***
+
 ![graph1](http://www.gnuplot.info/figs/front2.png) 
 
 
 O melhor utilitário de representação gráfica para Linux
 
 Site oficial: [GNUPlot](http://www.gnuplot.info/) ![graph2](http://www.gnuplot.info/figs/gaussians.png)
+
 
 # Instalação simples
 
