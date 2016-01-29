@@ -103,7 +103,7 @@ Edite o `Makefile`
 
 # Teste
 
-## Simples
+## Visual
 
 ```sh
 root@dexter:~/gnuplot-5.0.2$ gnuplot
@@ -127,3 +127,47 @@ gnuplot>
 ```
 
 Para um teste rápido, digite `test` e um gráfico deve aparecer
+
+[!test-graph](https://github.com/RafaelDexter/GNUPlot/blob/master/img/test.png)
+
+## TiKZ
+
+Siga a sequência de comandos
+
+1
+
+```
+Terminal type set to 'qt'
+gnuplot> set term tikz fulldoc
+Terminal type set to 'tikz'
+Options are 'latex nopreamble color standalone nogparrows notikzarrows nogppoints picenvironment nooriginreset bitmap rgbimage noclip notightboundingbox noexternalimages '
+```
+
+2
+
+```
+gnuplot> set output "nome.tex"
+```
+
+3
+
+```
+gnuplot> test
+```
+
+4
+
+```
+gnuplot> q
+```
+
+5
+
+```
+~/gnuplot-5.0.2$ pdflatex nome.tex && evince nome.pdf
+```
+
+Se tudo der certo, um gráfico idêntico ao anterior aparecerá, porém este será
+no formato `.pdf` .
+
+:alien:
