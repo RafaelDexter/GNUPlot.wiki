@@ -46,7 +46,7 @@ Mas atenção, pode acontecer que você já tenha algum desses pacotes e seu Lin
 Após ter instalado **todas** as depêndencias necessárias, é preciso criar dois *links* simbólicos. Acredito (:thought_balloon:) que para a maioria dos sistemas Linux o diretório não muda, estão basta copiar as seguintes linhas:
 
 ```sh
-root@dexter:~/Downloads# ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pcc /usr/lib/pkgconfig/lua.pc
+root@dexter:~/Downloads# ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pc /usr/lib/pkgconfig/lua.pc
 root@dexter:~/Downloads# ln -s /usr/lib/x86_64-linux-gnu/liblua5.2.so /usr/lib/liblua.so
 ```
 ## Configuração final
