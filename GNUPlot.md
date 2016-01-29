@@ -39,19 +39,19 @@ você pode copiar e colar no seu terminal a seguinte linha:
 apt-get -f install automake checkinstall libx11-dev libxt-dev libgd2-xpm-dev  liblua5.2-dev \
 libcairo2-dev libpango1.0-dev libreadline6-dev libwxgtk3.0-dev
 ```
-Mas atênção, pode acontecer que você já tenha algum desses pacotes e seu Linix ignore a instalação de outros pacaotes. Caso isso aconteça, instale separadamente pacote por pacote. :sweat_smile:
+Mas atenção, pode acontecer que você já tenha algum desses pacotes e seu Linux ignore a instalação de outros pacaotes. Caso isso aconteça, instale separadamente pacote por pacote. :sweat_smile:
 
 ## Configurações preliminares
 
 Após ter instalado **todas** as depêndencias necessárias, é preciso criar dois *links* simbólicos. Acredito (:thought_balloon:) que para a maioria dos sistemas Linux o diretório não muda, estão basta copiar as seguintes linhas:
 
 ```sh
-ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pc  /usr/lib/pkgconfig/lua.pc
-ln -s /usr/lib/x86_64-linux-gnu/liblua5.2.so  /usr/lib/liblua.so
+ln -s /usr/lib/x86_64-linux-gnu/pkgconfig/lua5.2.pcc/usr/lib/pkgconfig/lua.pc
+ln -s /usr/lib/x86_64-linux-gnu/liblua5.2.so /usr/lib/liblua.so
 ```
 ## Configuração final
 
-Agora você deve fazer o *download* do código do programa:
+Agora (ou antes, tanto faz  :stuck_out_tongue:) você deve fazer o *download* do código do programa:
 
 ### Download
 
@@ -72,6 +72,7 @@ Abra um terminal e vá até onde o *download* foi salvo. Para descompactar você
 make
 make install
 ```
+ :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
 
 ### Recomendada
 
