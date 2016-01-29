@@ -69,7 +69,8 @@ Configure:
 
 ```sh
 ~/Downloads$ cd gnuplot-5.0.2
-~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+--with-wx-single-threaded --with-cairo
 .
 .
 .
@@ -103,3 +104,26 @@ Edite o `Makefile`
 # Teste
 
 ## Simples
+
+```sh
+root@dexter:~/gnuplot-5.0.2$ gnuplot
+```
+
+A seguinte mensagem deve aparecer:
+
+```
+	G N U P L O T
+	Version 5.0 patchlevel 2    last modified 2015-12-24 
+
+	Copyright (C) 1986-1993, 1998, 2004, 2007-2015
+	Thomas Williams, Colin Kelley and many others
+
+	gnuplot home:     http://www.gnuplot.info
+	faq, bugs, etc:   type "help FAQ"
+	immediate help:   type "help"  (plot window: hit 'h')
+
+Terminal type set to 'qt'
+gnuplot>
+```
+
+Para um teste rápido, digite `test` e um gráfico deve aparecer
