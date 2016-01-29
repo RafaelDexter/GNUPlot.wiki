@@ -16,5 +16,15 @@ Nada... :swimmer:
 
 ### Make
 
+```
+Makefile:911: recipe for target 'term.o' failed
+```
 
-**Makefile:911: recipe for target 'term.o' failed**
+Provavelmente o **GNUPlot** não encontrou o diretório:
+
+```
+/usr/share/texmf/tex/latex/gnuplot
+```
+
+Verifique o diretório! Pode ser também que não tenha o pacote `gnuplot-tex`  :package:
+tente instalá-lo.
