@@ -72,22 +72,38 @@ Configure:
 ~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo > log.txt
 ```
+Se você estiver se perguntando "por que tem `> log.txt` ?" Este último parâmetro quer dizer que vou "jogar" toda a saída do `./configure` para o arquivo `log.txt`. Talvez você já sabia disso, mas o que você não sabe é que com esse parâmetro podemos identificar melhor as bibliotecas que estão faltando! Por exemplo:
 
-Se ocorrer tudo certo, aparecerá a seguinte mensagem:
+```sh
+configure: WARNING:
+Package requirements (Qt5Core Qt5Gui Qt5Network Qt5Svg Qt5PrintSupport) were not met:
 
+No package 'Qt5Core' found
+No package 'Qt5Gui' found
+No package 'Qt5Network' found
+No package 'Qt5Svg' found
+No package 'Qt5PrintSupport' found
 ```
-  LaTeX tutorial: no
-  cfg file for epslatex terminal: yes
-  TeX *.sty for lua/tikz terminal: yes
-  TeX files will be installed in /usr/share/texmf/tex/latex/gnuplot
-                               (use --with-texdir=DIR to change)
-  Help file: yes (always), in ${datarootdir}/gnuplot/5.0/gnuplot.gih
-  PostScript prologue files: yes (always)
+
+Seria um pouco difícil de achar o erros sem o `> log.txt`, pois esta mensagem estaria junto com todas as outras do  
+`./configure`. Se este erro aparecer para você, então configure de outro modo:
+
+```sh
+~/Downloads$ cd gnuplot-5.0.2
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+--with-wx-single-threaded --with-cairo --with-qt=no > log.txt
 ```
+
+ou
+
+```sh
+~/Downloads$ cd gnuplot-5.0.2
+~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+--with-wx-single-threaded --with-cairo --with-qt=qt4 > log.txt
+```
+
 
  :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
-
-Se você estiver se perguntando "por que tem `> log.txt` ?" Este último parâmetro quer dizer que vou "jogar" toda a saída do `./configure` para o arquivo `log.txt`. Talvez você já sabia disso, mas o que você não sabe é que com esse parâmetro podemos
 
 ```sh
 ~/gnuplot-5.0.2$ make
