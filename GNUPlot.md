@@ -71,12 +71,7 @@ Configure:
 ~/Downloads$ cd gnuplot-5.0.2
 ~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo
-.
-.
-.
-~/gnuplot-5.0.2$ make
 ```
- :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
 
 Se ocorrer tudo certo, aparecerá a seguinte mensagem:
 
@@ -90,16 +85,19 @@ Se ocorrer tudo certo, aparecerá a seguinte mensagem:
   PostScript prologue files: yes (always)
 ```
 
+ :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
+
+```sh
+~/gnuplot-5.0.2$ make
+```
+
+Neste ponto acontecem muitos erros!
+
 Por fim:
 
 ```sh
 root@dexter:~/gnuplot-5.0.2# make install
 ```
-
-
-#### Só para *experts*  :trollface:
-
-Edite o `Makefile`
 
 # Teste
 
