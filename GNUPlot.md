@@ -70,7 +70,7 @@ Configure:
 ```sh
 ~/Downloads$ cd gnuplot-5.0.2
 ~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
---with-wx-single-threaded --with-cairo
+--with-wx-single-threaded --with-cairo > log.txt
 ```
 
 Se ocorrer tudo certo, aparecerá a seguinte mensagem:
@@ -86,6 +86,8 @@ Se ocorrer tudo certo, aparecerá a seguinte mensagem:
 ```
 
  :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
+
+Se você estiver se perguntando "por que tem `> log.txt` ?" Este último parâmetro quer dizer que vou "jogar" toda a saída do `./configure` para o arquivo `log.txt`. Talvez você já sabia disso, mas o que você não sabe é que com esse parâmetro podemos
 
 ```sh
 ~/gnuplot-5.0.2$ make
