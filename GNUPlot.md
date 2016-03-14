@@ -32,6 +32,7 @@ Os pacotes necessários são:
 + libpango1.0-dev
 + libreadline6-dev
 + libwxgtk3.0-dev
++ libcerf-dev
 
 você pode copiar e colar no seu terminal a seguinte linha:
 
@@ -62,14 +63,14 @@ Versão [5.0.2](http://sourceforge.net/projects/gnuplot/files/)
 Abra um terminal e vá até onde o *download* foi salvo. Para descompactar você pode utilizar o seguinte comando:
 
 ```sh
-~/Downloads$ tar -zxvf gnuplot-5.0.2.tar.gz
+~/Downloads$ tar -zxvf gnuplot-5.0.3.tar.gz
 ```
 
 Configure:
 
 ```sh
-~/Downloads$ cd gnuplot-5.0.2
-~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+~/Downloads$ cd gnuplot-5.0.3
+~/gnuplot-5.0.3$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo > log.txt
 ```
 Se você estiver se perguntando "por que tem `> log.txt` ?" Este último parâmetro quer dizer que vou "jogar" toda a saída do `./configure` para o arquivo `log.txt`. Talvez você já sabia disso, mas o que você não sabe é que com esse parâmetro podemos identificar melhor as bibliotecas que estão faltando! Por exemplo:
@@ -89,7 +90,7 @@ Seria um pouco difícil de achar o erros sem o `> log.txt`, pois esta mensagem e
 `./configure`. Se este erro aparecer para você, então configure de outro modo:
 
 ```sh
-~/Downloads$ cd gnuplot-5.0.2
+~/Downloads$ cd gnuplot-5.0.3
 ~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo --with-qt=no > log.txt
 ```
@@ -97,7 +98,7 @@ Seria um pouco difícil de achar o erros sem o `> log.txt`, pois esta mensagem e
 ou
 
 ```sh
-~/Downloads$ cd gnuplot-5.0.2
+~/Downloads$ cd gnuplot-5.0.3
 ~/gnuplot-5.0.2$ ./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
 --with-wx-single-threaded --with-cairo --with-qt=qt4 > log.txt
 ```
@@ -106,7 +107,7 @@ ou
  :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
 
 ```sh
-~/gnuplot-5.0.2$ make
+~/gnuplot-5.0.3$ make
 ```
 
 Neste ponto acontecem muitos erros!
@@ -114,7 +115,7 @@ Neste ponto acontecem muitos erros!
 Por fim:
 
 ```sh
-root@dexter:~/gnuplot-5.0.2# make install
+root@dexter:~/gnuplot-5.0.3# make install
 ```
 
 # Teste
@@ -122,14 +123,14 @@ root@dexter:~/gnuplot-5.0.2# make install
 ## Visual
 
 ```sh
-root@dexter:~/gnuplot-5.0.2$ gnuplot
+root@dexter:~/gnuplot-5.0.3$ gnuplot
 ```
 
 A seguinte mensagem deve aparecer:
 
 ```
 	G N U P L O T
-	Version 5.0 patchlevel 2    last modified 2015-12-24 
+	Version 5.0 patchlevel 3    last modified 2015-12-24 
 
 	Copyright (C) 1986-1993, 1998, 2004, 2007-2015
 	Thomas Williams, Colin Kelley and many others
