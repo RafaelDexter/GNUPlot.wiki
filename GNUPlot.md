@@ -56,7 +56,7 @@ Agora (ou antes, tanto faz  :stuck_out_tongue:) você deve fazer o *download* do
 
 ### Download
 
-Versão [5.0.2](http://sourceforge.net/projects/gnuplot/files/)
+Versão [5.0.3](http://sourceforge.net/projects/gnuplot/files/)
 
 ### Instalando
 
