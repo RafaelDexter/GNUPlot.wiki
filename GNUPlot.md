@@ -103,20 +103,62 @@ ou
 --with-wx-single-threaded --with-cairo --with-qt=qt4 > log.txt
 ```
 
-
  :bangbang: O importante é achar o caminho correto para o diretório **gnuplot** dentro do diretório **latex**
+
+***
+
+Para quem quiser se aventurar e utilizar um outro compilador que não seja o gcc, fique a vontade :sunglasses:
+
+Particularmente, gosto de utilizar os compiladores da Intel. A minha configuração ficou assim:
+
+```sh
+./configure --with-lua=yes --with-texdir=/usr/share/texmf/tex/latex/gnuplot \
+--with-wx-single-threaded --with-cairo --with-qt=no CXX=icpc CXXCPP='icpc -E' \
+CPPFLAGS='-g -O3 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/intel64 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/' \
+CXXFLAGS='-g -O3 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/intel64 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/' \
+CFLAGS='-g -O3 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/intel64 -I/opt/intel/compilers_and_libraries_2016.2.181/linux/compiler/include/' \
+CC=icc CPP='icc -E' > log.txt
+```
+
+***
+
+Agora basta compilar, para isso executamos o comando `make` :
 
 ```sh
 ~/gnuplot-5.0.3$ make
 ```
 
-Neste ponto acontecem muitos erros!
+Neste ponto acontecem muitos erros! Uma mensagem de erro que aparece mas não impede do GNUPlot funcionar é esta:
 
-Por fim:
+```
+make[2]: Entering directory '/home/dexter/Downloads/gnuplot-5.0.3/docs'
+lua ../term/lua/gnuplot-tikz.lua termhelp > gnuplot-tikz.help
+/bin/bash: lua: command not found
+Makefile:904: recipe for target 'gnuplot-tikz.help' failed
+make[2]: *** [gnuplot-tikz.help] Error 127
+make[2]: Leaving directory '/home/dexter/Downloads/gnuplot-5.0.3/docs'
+Makefile:418: recipe for target 'all-recursive' failed
+make[1]: *** [all-recursive] Error 1
+make[1]: Leaving directory '/home/dexter/Downloads/gnuplot-5.0.3'
+Makefile:356: recipe for target 'all' failed
+make: *** [all] Error 2
+```
+
+Você pocde "checar" se a compilação está correta rodando o seguinte comando:
+
+```sh
+root@dexter:~/gnuplot-5.0.3$ make check
+```
+
+Se estiver tudo certo, aparecerá vários gráficos na tela.
+
+Por fim, você deve entrar como super-usuário :smoking: e:
 
 ```sh
 root@dexter:~/gnuplot-5.0.3# make install
 ```
+
+Pronto, está instalado, agora vamos testar.
 
 # Teste
 
